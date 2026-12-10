@@ -9,6 +9,6 @@ This problem is the last problem on the final exam and uses machine learning to 
 
 --------------------------------------
 ## How to execute:
-* Clone this repo from GitHub using `git clone (add https clone url here)`
+* Clone this repo from GitHub using `git clone https://github.com/emirick72/CS-580_Final_Exam_Programming_Prob.git`
 * `cd` into the repo on your machine (`cd CS-580_Final_Exam_Programming_Prob`)
 * Command to execute the program: (TBD)
